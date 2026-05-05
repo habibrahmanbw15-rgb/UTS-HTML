@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulir</title>
+</head>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .bungkus{
+        width: 600px;
+        border: 2px solid;
+        margin-left: 60px;
+        padding: 30px;
+    }
+</style>
+<body>
+    <div class="bungkus">
+        <header>
+                <h2>Formulir Pemesanan Bebek</h2>
+                <p>Silakan isi data di bawah ini untuk melakukan pemesanan.</p>
+                <hr>
+        </header>
+        <main>
+            <div class="formulir">
+                <form action="" >
+                    <div class="input">
+                        <label>Nama Lengkap:</label>
+                        <input type="text" name="nama_user" placeholder="Masukkan nama anda" required>
+                    </div>
+<br>
+                    <div class="input">
+                        <label>Alamat Email:</label>
+                        <input type="email" name="email_user" placeholder="contoh@gmail.com">
+                    </div>
+<br>
+                    <div class="input">
+                        <label>Jenis Kelamin:</label><br>
+                        <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+                        <input type="radio" name="gender" value="Perempuan"> Perempuan
+                    </div>
+<br>
+                    <div class="jumlah">
+                        <label>Jumlah Pesanan</label>
+                        <input type="number" name="" id="">
+                    </div>
+<br>
+                    <div class="input">
+                        <label>Menu Tambahan :</label><br>
+                        <input type="checkbox" name="extra" value="Nasi"> Tambah Nasi Putih<br>
+                        <input type="checkbox" name="extra" value="Sambal"> Tambah Sambal Korek<br>
+                        <input type="checkbox" name="extra" value="Lalapan"> Tambah Lalapan Extra<br>
+                        <input type="checkbox" name="extra" value="Lalapan"> Tambah Bumbu Kuning
+                    </div>
+<br>
+                    <div class="input">
+                        <label>Upload Foto Bukti Pembayaran (JPG/PNG):</label><br>
+                        <input type="file" name="bukti_bayar">
+                    </div>
+<br>
+                    <div class="input">
+                        <label>Catatan Pesanan / Saran:</label><br>
+                        <textarea name="catatan" rows="4" placeholder="Contoh: Bebeknya minta paha ya..."></textarea>
+                    </div>
+<br>
+                    <div class="input">
+                        <button type="submit" onclick="alert('Terima kasih! Pesanan anda sedang diproses.')">
+                            <a href="home.html" style="text-decoration: none; color: black;">Kirim Pesanan</a>
+                        </button>
+                    </div>
+                </form>
+        </main>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background: #eee; margin-top: 50px;">
+        <p>&copy; 2026 Sego Bebek Surabaya - Habibrahman</p>
+    </footer>
+</body>
+</html>
